@@ -1,0 +1,36 @@
+# Web Framework
+fastapi
+uvicorn[standard]
+
+# Database
+sqlalchemy[asyncio]
+asyncpg
+alembic
+
+# File Upload Support
+python-multipart
+
+# Document Parsing
+pypdf
+python-docx
+beautifulsoup4
+lxml
+
+# Token Counting (for chunking)
+tiktoken
+
+# Embeddings (runs locally)
+sentence-transformers
+
+# Reranking (runs locally)
+FlagEmbedding
+
+# Vector Database Client
+qdrant-client
+
+# LLM API calls (async HTTP)
+httpx
+
+# Config & Environment
+pydantic-settings
+python-dotenv

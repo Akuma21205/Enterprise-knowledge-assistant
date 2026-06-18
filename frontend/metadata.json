@@ -1,0 +1,6 @@
+{
+  "name": "Enterprise Knowledge Assistant",
+  "description": "An interactive enterprise-grade document intelligence dashboard featuring full chat with citations, document directory, PDF viewer layout, and deep analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

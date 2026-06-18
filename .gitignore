@@ -1,0 +1,22 @@
+# Environment secrets — NEVER commit this
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# Uploaded files (we'll store these locally)
+uploads/
+
+# Model cache (large files downloaded by sentence-transformers)
+.cache/
